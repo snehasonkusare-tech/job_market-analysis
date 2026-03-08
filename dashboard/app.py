@@ -544,7 +544,7 @@ elif page == "🌆 Geographic Intelligence":
                 lambda x: f"{x:.0f}%"
             )
             display_df.columns = ["City", "Jobs", "Median Salary", "% Remote"]
-            st.dataframe(display_df, use_container_width=True, hide_index=True)
+            st.table(display_df.reset_index(drop=True))
 
         # Remote vs onsite by city
         st.subheader("Remote vs Onsite Distribution by City")
@@ -729,7 +729,8 @@ elif page == "🎯 Personal Career Advisor":
                     lambda x: f"${x:,.0f}" if pd.notna(x) and x > 0 else "N/A"
                 )
                 top_matches.columns = ["Role", "Company", "City", "Salary", "Type", "Match"]
-                st.dataframe(top_matches, use_container_width=True, hide_index=True)
+                st.table(top_matches.reset_index(drop=True))
+                
         else:
             st.info("👈 Fill in your profile on the left and click **Analyze My Profile**")
             st.markdown("""
