@@ -1,12 +1,13 @@
+streamlit==1.41.0
 pandas
 numpy
 scikit-learn
 xgboost
 plotly
-streamlit
 loguru
 requests
 beautifulsoup4
 rapidfuzz
 python-dotenv
 tqdm
+altair==5.4.1
